@@ -5,8 +5,7 @@ from email.mime.text import MIMEText
 from email.mime.base import MIMEBase
 from email import encoders
 import pandas as pd
-import matplotlib.pyplot as plt
-from datetime import date, datetime
+from datetime import date
 
 # --- HÀM TỰ ĐỘNG HÓA (MÔ PHỎNG BACKEND LOGIC) ---
 import requests # Thư viện dùng để gọi API
